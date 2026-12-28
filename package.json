@@ -1,0 +1,13 @@
+{
+  "name": "task-board",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server/start.js",
+    "test": "node --test server/contract.test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.0.0",
+    "express": "^5.0.0"
+  }
+}
